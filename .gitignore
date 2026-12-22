@@ -221,3 +221,4 @@ __marimo__/
 
 # MyST build outputs
 _build
+bin/json/secrets.json

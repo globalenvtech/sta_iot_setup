@@ -117,7 +117,7 @@ The guide is written based on the instructions provided by official HA website [
         - Services are not physical devices, for example an online provider like a weather service. The service will have temperatures and humidity as associated entities.
     - ***Entities***: basic building blocks of HA. It is usually a sensor, actor or function, and is usually part of a device.
     - ***Areas***: grouping of devices and entities that represent an area or a room.
-    - ***Automations***: a series of steps when something chages. **When**, **And if**, **Then do**. For more information refer to [here](https://www.home-assistant.io/docs/automation/basics/)
+    - ***Automations***: a series of steps when something changes. **When**, **And if**, **Then do**. For more information refer to [here](https://www.home-assistant.io/docs/automation/basics/)
     - ***Scripts***: a saved list of steps that run when manually started by the user. It can be used for a button, when the button is pressed the script runs. It can also be triggered by an automation. Unlike Automation it does not run by itself. For more information refer to [here](https://www.home-assistant.io/docs/script/).
     - ***Scenes***: predefined settings for your devices. For e.g. Movie night scene will dim the lights, switch on TV and close the blinds. For more information refer to [here](https://www.home-assistant.io/integrations/scene/).
     - ***Apps***: applications that run alongside HA. Apps are only available on HA operating system and not on containers. For more information refer to [here](https://www.home-assistant.io/docs/apps-and-integrations/#apps).
