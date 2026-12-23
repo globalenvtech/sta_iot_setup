@@ -46,3 +46,5 @@
 7. If everything is successful we will see observations coming in from HA. Go to http://127.0.0.1/frost/v1.1/Observations and see the observations coming in. If not refer to the troubleshooting from the [github repository](https://github.com/GeoffWilliams/ha-sensorthings)
 
 8. Go to grafana that is installed together with your FROST Server "hostname.local/grafana" and set it up according to instructions [here](https://chenkianwee.github.io/yun2infinity/docs/02/grafana/).
+
+9. Next we will extract data from FROST-Server and do some simple analytics

@@ -16,7 +16,8 @@ project:
         - file: docs/03_int_thread_sonoff.md
         - file: docs/04_int_thread_aqara_dev.md
     - file: docs/05_ha2sta.md
-    - file: docs/06_ha_api.md
+    - file: docs/06_sta.md
+    - file: docs/07_ha_api.md
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
 site:
   options:
